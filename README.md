@@ -11,7 +11,7 @@
 
 - 📄 Know about my experiences [3rd year Isep Student](3rd year Isep Student)
 
-- ⚡ Fun fact **Lo**
+- ⚡ Fun fact **New interest for research**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
