@@ -1,17 +1,17 @@
-<h1 align="center">Hi 👋, I'm Valentin Guérin-Jentet</h1>
+<h1 align="center">Hi , I'm Valentin Guérin-Jentet</h1>
 <h3 align="center">A researcher passionate about AI applied to oncology and neurology</h3>
 
-- 🔭 I’m currently working on [RestaurantDiary](https://github.com/valjentet/RestaurantDiary)
+-  I’m currently working on [RestaurantDiary](https://github.com/valjentet/RestaurantDiary)
 
-- 🌱 I’m currently learning **Advanced Python for IA and adding new code on my Restaurant App**
+-  I’m currently learning **Advanced Python for IA and adding new code on my Restaurant App**
 
-- 👨‍💻 All of my projects are available at [https://github.com/valjentet](https://github.com/valjentet)
+-  All of my projects are available at [https://github.com/valjentet](https://github.com/valjentet)
 
-- 📫 How to reach me **valentin.jentet@gmail.com**
+-  How to reach me **valentin.jentet@gmail.com**
 
-- 📄 Know about my experiences **3rd year Isep Student**
+-  Know about my experiences **3rd year Isep Student**
 
-- ⚡ Fun fact **New interest for research**
+-  Fun fact **New interest for research**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
