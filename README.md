@@ -1,15 +1,15 @@
 <h1 align="center">Hi , I'm Valentin Guérin-Jentet</h1>
-<h3 align="center">A researcher passionate about AI applied to oncology and neurology</h3>
+<h3 align="center">A researcher passionate about AI applied to oncology, neurology and medical applications</h3>
 
--  I’m currently working on [RestaurantDiary](https://github.com/valjentet/RestaurantDiary)
+-  I’m currently working on [AI-privacy-analysis](https://github.com/valjentet/AI-privacy-analysis)
 
--  I’m currently learning **Advanced Python for IA and adding new code on my Restaurant App**
+-  I’m currently learning **more about attack on AI system with and data leak**
 
 -  All of my projects are available at [https://github.com/valjentet](https://github.com/valjentet)
 
 -  How to reach me **valentin.jentet@gmail.com**
 
--  Know about my experiences **3rd year Isep Student**
+-  Know about my experiences **graduated engineer**
 
 -  Fun fact **New interest for research**
 
