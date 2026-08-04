@@ -9,7 +9,7 @@
 
 -  How to reach me **valentin.jentet@gmail.com**
 
--  Know about my experiences **graduated engineer**
+-  Know about my experiences **graduated engineer in Data/AI**
 
 -  Fun fact **New interest for research**
 
