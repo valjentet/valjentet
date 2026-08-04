@@ -11,7 +11,7 @@
 
 -  Know about my experiences **graduated engineer in Data/AI**
 
--  Fun fact **New interest for research**
+-  Fun fact **PhD in coming, but first, research engineer**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
