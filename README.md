@@ -1,7 +1,7 @@
 <h1 align="center">Hi , I'm Valentin Guérin-Jentet</h1>
 <h3 align="center">A researcher passionate about AI applied to oncology, neurology and medical applications</h3>
 
--  I’m currently working on **Where does my money goes** (Dashboard of Bank transactions compatible with Revolut and many CSV format)
+-  I’m currently working on [**Where does my money goes**](https://github.com/valjentet/Wheredoesmymoneygoes) (Dashboard of Bank transactions compatible with Revolut and many CSV format)
 
 -  I’m currently learning **more about attack on AI system with and data leak**
 
